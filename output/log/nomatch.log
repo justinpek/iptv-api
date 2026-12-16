@@ -92,3 +92,6 @@ Ningxia Satellite Channel (576p),http://39.134.115.163:8080/PLTV/88888910/224/32
 Pingxiang TV News Channel (576p) [Not 24/7],http://www.pxitv.com:8099/hls-live/livepkgr/_definst_/pxitvevent/pxtv1stream.m3u8
 Qianjiang Channel,rtmp://splay-qukan.cztv.com/live/1792059352668052
 Qinghai TV (576p),http://39.134.115.163:8080/PLTV/88888910/224/3221225727/index.m3u8
+CGTN,https://0472.org/hls/cgtn.m3u8
+QTV-1,http://119.166.53.110:85/tsfile/live/1000_1.m3u8
+CGTN,http://english-livetx.cgtn.com/hls/yypdyyctzb_hd.m3u8
